@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 320" width="1120" height="320" role="img" aria-labelledby="title">
+  <title id="title">Samuel Costa · Robótica, 3D e web</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101918"/>
+      <stop offset="1" stop-color="#0a1110"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="81%" cy="48%" r="43%">
+      <stop stop-color="#264f39" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#12201a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#304a3c"/>
+      <stop offset="1" stop-color="#121e19"/>
+    </linearGradient>
+    <linearGradient id="core" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b8e6a3"/>
+      <stop offset="1" stop-color="#6cab72"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#81a58b" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="panel"><rect x="1" y="1" width="1118" height="318" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#panel)">
+    <rect width="1120" height="320" fill="url(#background)"/>
+    <rect width="1120" height="320" fill="url(#glow)"/>
+    <path d="M624 0h496v320H564Z" fill="url(#grid)"/>
+    <g fill="none" stroke="#7d9f87" stroke-opacity=".30">
+      <circle cx="900" cy="159" r="121"/>
+      <circle cx="900" cy="159" r="147" stroke-dasharray="2 8"/>
+      <path d="M900 0v35m0 247v38M740 159h38m244 0h38"/>
+      <path d="M681 82h43l20 20h53m205 110h43l19 19h56M696 244h64l21-21"/>
+      <circle cx="681" cy="82" r="3" fill="#88ba91"/>
+      <circle cx="696" cy="244" r="3" fill="#88ba91"/>
+    </g>
+
+    <ellipse cx="902" cy="253" rx="113" ry="18" fill="#020905" opacity=".64"/>
+    <path d="m782 148 118 65v30l-118-65Z" fill="#102219" stroke="#4b6856"/>
+    <path d="m900 213 118-65v30l-118 65Z" fill="#203b2d" stroke="#4b6856"/>
+    <path d="m782 148 118-65 118 65-118 65Z" fill="url(#top)" stroke="#829c85" stroke-width="2"/>
+    <path d="m797 148 103-57 103 57-103 57Z" fill="none" stroke="#6d9e7e" stroke-opacity=".58"/>
+
+    <g fill="none" stroke="#8bb994" stroke-width="2" opacity=".76">
+      <path d="m838 126 27 14m-41-6 26 14m-40-6 27 14m114-31-25 14m40-6-25 14m39-6-25 14M831 165l28-16m-12 25 28-16m-13 25 28-16m78-2-29-16m14 25-29-16m13 25-28-16"/>
+      <path d="m799 180 30 16m8 5 14 8m105-8 34-19m-20 18 21-12"/>
+    </g>
+    <path d="m850 136 50 27v15l-50-27Z" fill="#44734c"/>
+    <path d="m900 163 50-27v15l-50 27Z" fill="#638f60"/>
+    <path d="m850 136 50-28 50 28-50 27Z" fill="url(#core)" stroke="#bce7ad" stroke-width="1.5"/>
+    <path d="m870 136 30-17 30 17-30 17Z" fill="#a7d498" stroke="#315843" stroke-width="1.2"/>
+    <path d="m883 136 17-9 17 9-17 9Z" fill="#315843"/>
+
+    <path d="M62 73h54" stroke="#a3d790" stroke-width="4" stroke-linecap="round"/>
+    <text x="58" y="177" fill="#f2f6ed" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="79" letter-spacing="-4">Samuel Costa</text>
+    <text x="62" y="235" fill="#b8d9b6" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" font-size="29">Robótica, 3D e web</text>
+  </g>
+  <rect x="1" y="1" width="1118" height="318" rx="22" fill="none" stroke="#375649" stroke-width="2"/>
+</svg>
